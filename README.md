@@ -1,2 +1,2 @@
 # my-first-project
-Inve
+Inventory management app
